@@ -1,0 +1,12 @@
+# Reportes y datos sensibles
+*.csv
+*.xlsx
+Reports/
+
+# Archivos de SQL Server y respaldos
+*.bak
+*.trn
+*.ldf
+*.mdf
+*.xel
+EOF
